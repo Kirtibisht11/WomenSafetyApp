@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 🌸 General App Strings -->
+    <string name="app_name">Women Safety App</string>
+    <string name="guardian_alert">Guardian Alert</string>
+    <string name="your_safety_priority">Your safety, our priority</string>
+
+    <!-- 🌟 Home Screen -->
+    <string name="protection_message">Always here to protect you</string>
+    <string name="system_active">System Active</string>
+    <string name="safety_enabled">All safety features enabled</string>
+    <string name="sos_label">SOS</string>
+    <string name="press_for_help">Press for Help</string>
+    <string name="emergency_contacts">Emergency\nContacts</string>
+    <string name="settings_label">Settings</string>
+
+    <!-- 🔐 Login / Registration -->
+    <string name="hello_welcome">Hello, Welcome!</string>
+    <string name="are_you_new_user">Are you a new user?</string>
+    <string name="sign_in">Sign In</string>
+    <string name="create_account">Create Account</string>
+    <string name="username">Username</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="verification_code">Verification Code</string>
+    <string name="send_verification_code">Send Verification Code</string>
+
+    <!-- ♿ Accessibility / Content Descriptions -->
+    <string name="back_button_desc">Go back</string>
+    <string name="system_active_icon">System status icon</string>
+    <string name="sos_icon">SOS icon</string>
+    <string name="emergency_contacts_icon">Emergency contacts icon</string>
+    <string name="settings_icon">Settings icon</string>
+
+    <!-- ✅ Emergency Contacts Accessibility -->
+    <string name="police_icon_desc">Police icon</string>
+    <string name="call_police_desc">Call Police button</string>
+    <string name="contact_icon_desc">Contact icon</string>
+    <string name="edit_contact_desc">Edit contact button</string>
+    <string name="add_contact_desc">Add contact button</string>
+
+    <!-- 🚨 Emergency Contacts Screen -->
+    <string name="police_emergency">Police Emergency</string>
+    <string name="your_emergency_contacts">Your Emergency Contacts</string>
+    <string name="mom">Mom</string>
+    <string name="dad">Dad</string>
+    <string name="contact_mom_number">+91 98765 43210</string>
+    <string name="contact_dad_number">+91 98765 43211</string>
+    <string name="police_number">100</string>
+
+    <!-- 🌍 Country Code Dropdown List -->
+    <string-array name="country_codes">
+        <item>+91 (India)</item>
+        <item>+1 (USA)</item>
+        <item>+44 (UK)</item>
+        <item>+61 (Australia)</item>
+        <item>+81 (Japan)</item>
+        <item>+971 (UAE)</item>
+        <item>+49 (Germany)</item>
+        <item>+33 (France)</item>
+        <item>+65 (Singapore)</item>
+        <item>+27 (South Africa)</item>
+    </string-array>
+
+    <!-- 🌍 Google Maps API Key -->
+    <string name="google_maps_key">YOUR_API_KEY_HERE</string>
+
+</resources>

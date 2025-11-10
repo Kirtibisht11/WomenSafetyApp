@@ -1,0 +1,38 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 🌸 Base App Theme (AppCompat version) -->
+    <style name="Theme.WomenSafetyApp" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">#8B1538</item>
+        <item name="colorPrimaryDark">#6A0F2B</item>
+        <item name="colorAccent">#E91E63</item>
+
+        <!-- Backgrounds and surfaces -->
+        <item name="android:windowBackground">#F5F5F5</item>
+        <item name="android:navigationBarColor">#8B1538</item>
+        <item name="android:statusBarColor">#8B1538</item>
+
+        <!-- Text and icons -->
+        <item name="android:textColorPrimary">#212121</item>
+        <item name="android:textColorSecondary">#757575</item>
+
+        <!-- Switch, SeekBar, Buttons use accent -->
+        <item name="colorControlActivated">#8B1538</item>
+        <item name="colorControlHighlight">#B71C1C</item>
+        <item name="colorControlNormal">#757575</item>
+
+        <!-- No ActionBar by default -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Variant without ActionBar (used for splash, etc.) -->
+    <style name="Theme.WomenSafetyApp.NoActionBar" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#8B1538</item>
+        <item name="colorPrimaryDark">#6A0F2B</item>
+        <item name="colorAccent">#E91E63</item>
+        <item name="android:statusBarColor">#8B1538</item>
+        <item name="android:navigationBarColor">#8B1538</item>
+    </style>
+
+</resources>

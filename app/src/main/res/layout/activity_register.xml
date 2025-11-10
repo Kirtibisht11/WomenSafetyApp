@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- 💜 App Title -->
+        <TextView
+            android:text="User Registration"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#3F51B5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp" />
+
+        <!-- 🔲 Container Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:elevation="4dp"
+            android:padding="20dp"
+            android:layout_marginBottom="30dp"
+            android:layout_marginHorizontal="4dp"
+            android:clipToOutline="true"
+            android:background="@drawable/rounded_bg">
+
+            <!-- 👩‍💼 Full Name -->
+            <EditText
+                android:id="@+id/nameField"
+                android:hint="Full Name"
+                android:inputType="textPersonName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:drawableStart="@android:drawable/ic_menu_edit"
+                android:padding="12dp"
+                android:background="@drawable/input_bg"
+                android:layout_marginBottom="14dp" />
+
+            <!-- 📞 Phone Number with Country Code -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="14dp">
+
+                <Spinner
+                    android:id="@+id/countryCodeSpinner"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:entries="@array/country_codes"
+                    android:paddingHorizontal="10dp"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/input_bg" />
+
+                <EditText
+                    android:id="@+id/phoneField"
+                    android:hint="Phone Number"
+                    android:inputType="phone"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:drawableStart="@android:drawable/ic_menu_call"
+                    android:padding="12dp"
+                    android:background="@drawable/input_bg" />
+            </LinearLayout>
+
+            <!-- 📧 Email -->
+            <EditText
+                android:id="@+id/emailField"
+                android:hint="Email Address"
+                android:inputType="textEmailAddress"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:drawableStart="@android:drawable/ic_dialog_email"
+                android:padding="12dp"
+                android:background="@drawable/input_bg"
+                android:layout_marginBottom="18dp" />
+
+            <!-- 🚨 Emergency Contact 1 -->
+            <EditText
+                android:id="@+id/contact1Field"
+                android:hint="Emergency Contact 1"
+                android:inputType="phone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:drawableStart="@android:drawable/ic_menu_call"
+                android:padding="12dp"
+                android:background="@drawable/input_bg"
+                android:layout_marginBottom="10dp" />
+
+            <Button
+                android:id="@+id/verifyContact1Btn"
+                android:text="Verify Contact 1 on WhatsApp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#009688"
+                android:textColor="@android:color/white"
+                android:layout_marginBottom="16dp"
+                android:padding="10dp"
+                android:textStyle="bold" />
+
+            <!-- 🚨 Emergency Contact 2 -->
+            <EditText
+                android:id="@+id/contact2Field"
+                android:hint="Emergency Contact 2"
+                android:inputType="phone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:drawableStart="@android:drawable/ic_menu_call"
+                android:padding="12dp"
+                android:background="@drawable/input_bg"
+                android:layout_marginBottom="16dp" />
+
+            <!-- 🛡 Share Option -->
+            <CheckBox
+                android:id="@+id/shareCheckbox"
+                android:text="Share my details with authorities in emergencies"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#444"
+                android:layout_marginBottom="20dp" />
+
+            <!-- 📝 Register Button -->
+            <Button
+                android:id="@+id/registerButton"
+                android:text="Register"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#3F51B5"
+                android:textColor="@android:color/white"
+                android:textStyle="bold"
+                android:padding="12dp"
+                android:elevation="3dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
